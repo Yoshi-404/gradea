@@ -93,23 +93,14 @@ header.top {
   letter-spacing: -0.01em;
 }
 
-.logo-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5px;
-  width: 28px;
-  height: 28px;
-  transform: rotate(-4deg);
+.logo-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: block;
+  flex: none;
+  box-shadow: 0 2px 0 rgba(23, 35, 59, 0.18);
 }
-
-.logo-grid i {
-  border-radius: 4px;
-}
-
-.logo-grid i:nth-child(1) { background: var(--c-blue); }
-.logo-grid i:nth-child(2) { background: var(--c-yellow); }
-.logo-grid i:nth-child(3) { background: var(--c-pink); }
-.logo-grid i:nth-child(4) { background: var(--c-green); }
 
 nav.main {
   margin-left: auto;
