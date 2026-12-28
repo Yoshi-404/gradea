@@ -2,26 +2,36 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
   <title>Política de Privacidade — Gradea</title>
   <meta name="description" content="Política de Privacidade do aplicativo Gradea (com.gradea.app), em conformidade com a LGPD.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="./index.html">Gradea</a>
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="./index.html">Início</a>
+  <header class="top">
+    <div class="top-in">
+      <a class="logo" href="./index.html" aria-label="Gradea — início">
+        <span class="logo-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Gradea
+      </a>
+      <nav class="main" aria-label="Navegação principal">
+        <a class="hide-sm" href="./index.html">Início</a>
         <a href="./privacy.html" aria-current="page">Privacidade</a>
         <a href="./terms.html">Termos</a>
+        <a class="cta" href="./index.html#beta">Entrar no beta</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main class="wrap">
+    <a class="back-link" href="./index.html">&larr; Voltar para o início</a>
+
     <article class="legal">
+      <span class="doc-badge">Documento legal · LGPD</span>
       <h1>Política de Privacidade — Gradea</h1>
       <p class="meta"><strong>Última atualização:</strong> 21 de dezembro de 2026 · <strong>Versão:</strong> 1.0</p>
 
@@ -134,13 +144,16 @@
   </main>
 
   <footer>
-    <div class="container footer-inner">
+    <div class="foot-in">
       <span>&copy; 2026 Gradea · Yan Y. Arakaki</span>
-      <div class="footer-links">
+      <nav aria-label="Rodapé">
         <a href="./index.html">Início</a>
-        <a href="./terms.html">Termos de Uso</a>
+        <a href="./privacy.html">Privacidade</a>
+        <a href="./terms.html">Termos</a>
+        <a href="./index.html#beta">Beta fechado</a>
+        <a href="https://github.com/Yoshi-404" target="_blank" rel="noopener">GitHub</a>
         <a href="mailto:arakaki.yan.jp@gmail.com">Contato</a>
-      </div>
+      </nav>
     </div>
   </footer>
 </body>
