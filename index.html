@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Gradea — Beta fechado · Organização acadêmica</title>
-  <meta name="description" content="Gradea (beta fechado): organize sua grade horária, notas, faltas, tarefas, sessões de foco e carteirinha em um só lugar — offline por padrão, para Android e iOS.">
+  <title>Gradea — Organização acadêmica (beta fechado)</title>
+  <meta name="description" content="Gradea: organize grade horária, notas, faltas, tarefas, foco e carteirinha. Funciona offline, sem anúncios. Beta fechado para Android e iOS.">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -16,162 +16,120 @@
         <span>Gradea</span>
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
-        <a href="./index.html" aria-current="page">Início</a>
-        <a href="#capturas">Capturas</a>
+        <a href="#telas">Telas</a>
         <a href="#recursos">Recursos</a>
         <a href="#beta">Beta</a>
         <a href="./privacy.html">Privacidade</a>
+        <a href="./terms.html">Termos</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="container">
-        <span class="badge">Beta fechado · Android e iOS</span>
-        <h1>Organize grade, notas, faltas e carteirinha.</h1>
-        <p class="subtitle">
-          Funciona offline, sem anúncios e sem rastreamento. Conta na nuvem é opcional e gratuita no beta.
-        </p>
-        <div class="cta-group">
-          <a class="btn btn-primary" href="mailto:arakaki.yan.jp@gmail.com?subject=Interesse%20no%20beta%20fechado%20%E2%80%94%20Gradea&amp;body=Ol%C3%A1%2C%20Yan!%0A%0AQuero%20participar%20do%20beta%20fechado%20do%20Gradea.%0A-%20Sistema%20(Android%20ou%20iOS)%3A%20%0A-%20Curso%20%2F%20per%C3%ADodo%20(opcional)%3A%20%0A">
-            <span>Quero entrar no beta</span>
-            <svg class="btn-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14"/>
-              <path d="m13 6 6 6-6 6"/>
-            </svg>
-          </a>
-          <a class="btn btn-secondary" href="#capturas">Ver capturas</a>
-        </div>
-      </div>
-    </section>
-
-    <div class="container">
-      <section aria-labelledby="origem-titulo">
-        <div class="card story-card">
-          <h2 id="origem-titulo">UniFluxo TCC &rarr; Gradea</h2>
-          <p>
-            O app nasceu como o <strong>UniFluxo</strong>, um Trabalho de Conclusão de Curso focado na rotina universitária. Com o uso real, foi reescrito com foco em privacidade, modo offline-first, widgets nativos e estabilidade — tornando-se o <strong>Gradea</strong>, hoje em beta fechado antes do lançamento na Google Play e na App Store.
-          </p>
-        </div>
-      </section>
-
-      <section id="capturas" class="section-spaced" aria-labelledby="capturas-titulo">
-        <h2 id="capturas-titulo" class="section-title">Capturas reais</h2>
-        <div class="screenshots-grid">
-          <figure class="screenshot-item">
-            <img class="screenshot-img" src="./assets/home.jpg" alt="Tela inicial do Gradea exibindo próxima aula, média geral, tarefas pendentes, tempo de foco e saldo da carteira." width="919" height="2000" loading="lazy">
-            <figcaption>Início e resumo do dia</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img class="screenshot-img" src="./assets/student-id.jpg" alt="Carteirinha estudantil digital no Gradea com código de barras e botão para exibir QR Code." width="919" height="2000" loading="lazy">
-            <figcaption>Carteirinha digital</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img class="screenshot-img" src="./assets/calendar.jpg" alt="Calendário mensal do Gradea com legenda de provas, tarefas e aulas por data." width="919" height="2000" loading="lazy">
-            <figcaption>Calendário de provas e tarefas</figcaption>
-          </figure>
-          <figure class="screenshot-item">
-            <img class="screenshot-img" src="./assets/settings.jpg" alt="Configurações do Gradea com lembretes antes da aula, modo recesso, máscara nos widgets e backup local em JSON." width="919" height="2000" loading="lazy">
-            <figcaption>Privacidade, lembretes e backup</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="recursos" class="section-spaced" aria-labelledby="recursos-titulo">
-        <h2 id="recursos-titulo" class="section-title">Principais recursos</h2>
-        <div class="grid">
-          <article class="card feature-card">
-            <h3>
-              <svg class="feature-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="17" rx="3"/>
-                <path d="M8 2v4M16 2v4M3 10h18"/>
-                <path d="M8 14h4"/>
-              </svg>
-              <span>Grade horária</span>
-            </h3>
-            <p>Próxima aula, disciplinas por dia da semana e compartilhamento por QR Code ou código (sem notas ou faltas).</p>
-          </article>
-
-          <article class="card feature-card">
-            <h3>
-              <svg class="feature-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 19V5"/>
-                <path d="M4 19h16"/>
-                <path d="M8 15v-3M12 15V8M16 15v-5"/>
-              </svg>
-              <span>Notas, faltas e simulador</span>
-            </h3>
-            <p>Avaliações, pesos, limite de faltas e alertas antes de ultrapassar o permitido.</p>
-          </article>
-
-          <article class="card feature-card">
-            <h3>
-              <svg class="feature-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
-                <path d="M10 21a2 2 0 0 0 4 0"/>
-              </svg>
-              <span>Tarefas e lembretes</span>
-            </h3>
-            <p>Provas e atividades com prazos, horários e notificações locais configuráveis.</p>
-          </article>
-
-          <article class="card feature-card">
-            <h3>
-              <svg class="feature-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="13" r="8"/>
-                <path d="M12 9v4l2.5 2.5"/>
-                <path d="M9 2h6"/>
-              </svg>
-              <span>Modo Foco</span>
-            </h3>
-            <p>Cronômetro de estudo vinculado às disciplinas com histórico e meta diária.</p>
-          </article>
-
-          <article class="card feature-card">
-            <h3>
-              <svg class="feature-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="5" width="20" height="14" rx="3"/>
-                <path d="M2 10h20"/>
-                <path d="M7 15h4"/>
-              </svg>
-              <span>Carteira e carteirinha</span>
-            </h3>
-            <p>Controle manual de saldo, histórico de usos e código de barras/QR com opção de máscara nos widgets.</p>
-          </article>
-
-          <article class="card feature-card">
-            <h3>
-              <svg class="feature-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3 5 6v6c0 4.5 3 8 7 9 4-1 7-4.5 7-9V6l-7-3Z"/>
-                <path d="m9.5 12 2 2 3.5-4"/>
-              </svg>
-              <span>Privacidade</span>
-            </h3>
-            <p>Armazenamento offline no cofre seguro do sistema, com exportação e exclusão permanente pelo app.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="beta" class="section-spaced" aria-labelledby="beta-titulo">
-        <div class="card beta-card">
-          <h2 id="beta-titulo">Participar do beta fechado</h2>
-          <p>
-            Vagas abertas para testar no <strong>Android</strong> e <strong>iOS</strong>. Envie um e-mail informando seu sistema operacional.
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-status">Beta fechado · Android e iOS</p>
+          <h1>Grade, notas, faltas e carteirinha no mesmo lugar.</h1>
+          <p class="subtitle">
+            Organizador acadêmico feito para funcionar offline, sem anúncios e sem rastreamento. Nasceu como o TCC <strong>UniFluxo</strong> e evoluiu para o Gradea.
           </p>
           <div class="cta-group">
             <a class="btn btn-primary" href="mailto:arakaki.yan.jp@gmail.com?subject=Interesse%20no%20beta%20fechado%20%E2%80%94%20Gradea&amp;body=Ol%C3%A1%2C%20Yan!%0A%0AQuero%20participar%20do%20beta%20fechado%20do%20Gradea.%0A-%20Sistema%20(Android%20ou%20iOS)%3A%20%0A-%20Curso%20%2F%20per%C3%ADodo%20(opcional)%3A%20%0A">
-              <span>Enviar e-mail</span>
-              <svg class="btn-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14"/>
-                <path d="m13 6 6 6-6 6"/>
-              </svg>
+              Quero participar do beta
             </a>
+            <a class="text-link" href="#telas">Ver mais telas &darr;</a>
           </div>
-          <p class="beta-email"><a href="mailto:arakaki.yan.jp@gmail.com">arakaki.yan.jp@gmail.com</a></p>
+          <p class="hero-note">
+            Acesso gratuito durante o beta · Conta na nuvem opcional
+          </p>
         </div>
-      </section>
-    </div>
+
+        <figure class="hero-shot">
+          <img
+            src="./assets/home.jpg"
+            alt="Tela inicial do Gradea com próxima aula, média geral, tarefas pendentes, tempo de foco e saldo da carteira."
+            width="919"
+            height="2000"
+            fetchpriority="high"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section class="origin-band" aria-labelledby="origem-titulo">
+      <div class="container origin-inner">
+        <h2 id="origem-titulo">UniFluxo (TCC) &rarr; Gradea</h2>
+        <p>
+          Começou como Trabalho de Conclusão de Curso para resolver a rotina da faculdade. Com o uso real, foi reescrito com foco em privacidade, modo offline-first, widgets nativos e estabilidade antes da publicação na Google Play e na App Store.
+        </p>
+      </div>
+    </section>
+
+    <section id="telas" class="container section-block" aria-labelledby="telas-titulo">
+      <h2 id="telas-titulo" class="section-heading">Mais telas do app</h2>
+      <div class="screens-grid">
+        <figure class="screen-item">
+          <img src="./assets/student-id.jpg" alt="Carteirinha estudantil digital no Gradea com código de barras e botão para exibir QR Code." width="919" height="2000" loading="lazy">
+          <figcaption>Carteirinha digital com código de barras e QR</figcaption>
+        </figure>
+        <figure class="screen-item">
+          <img src="./assets/calendar.jpg" alt="Calendário mensal do Gradea com legenda de provas, tarefas e aulas por data." width="919" height="2000" loading="lazy">
+          <figcaption>Calendário de provas, tarefas e aulas</figcaption>
+        </figure>
+        <figure class="screen-item">
+          <img src="./assets/settings.jpg" alt="Configurações do Gradea com lembretes antes da aula, modo recesso, máscara nos widgets e backup local em JSON." width="919" height="2000" loading="lazy">
+          <figcaption>Lembretes, modo recesso e backup em JSON</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="recursos" class="container section-block" aria-labelledby="recursos-titulo">
+      <h2 id="recursos-titulo" class="section-heading">O que o Gradea faz</h2>
+      <dl class="features-list">
+        <div class="feature-row">
+          <dt>Grade horária</dt>
+          <dd>Mostra a próxima aula, organiza disciplinas por dia da semana e compartilha a grade por QR Code ou código — sem expor notas nem faltas.</dd>
+        </div>
+        <div class="feature-row">
+          <dt>Notas, faltas e simulador</dt>
+          <dd>Avaliações com pesos, controle do limite de faltas e aviso antes de estourar a frequência permitida.</dd>
+        </div>
+        <div class="feature-row">
+          <dt>Tarefas e lembretes</dt>
+          <dd>Cadastro de provas e atividades com prazos e notificações locais configuráveis, respeitando o modo recesso.</dd>
+        </div>
+        <div class="feature-row">
+          <dt>Modo Foco</dt>
+          <dd>Cronômetro de estudo ligado às disciplinas, com histórico de sessões e meta diária.</dd>
+        </div>
+        <div class="feature-row">
+          <dt>Carteira e carteirinha</dt>
+          <dd>Controle manual de saldo, histórico de usos e exibição de código de barras ou QR Code, com máscara nos widgets.</dd>
+        </div>
+        <div class="feature-row">
+          <dt>Privacidade local</dt>
+          <dd>Dados guardados no cofre seguro do aparelho. Sincronização na nuvem é opcional, com exportação e exclusão permanente pelo app.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="beta" class="container section-block" aria-labelledby="beta-titulo">
+      <div class="beta-panel">
+        <div>
+          <h2 id="beta-titulo">Participar do beta fechado</h2>
+          <p>
+            Aberto para estudantes em <strong>Android</strong> e <strong>iOS</strong>. Envie um e-mail informando seu sistema para receber acesso.
+          </p>
+        </div>
+        <div class="beta-cta">
+          <a class="btn btn-primary" href="mailto:arakaki.yan.jp@gmail.com?subject=Interesse%20no%20beta%20fechado%20%E2%80%94%20Gradea&amp;body=Ol%C3%A1%2C%20Yan!%0A%0AQuero%20participar%20do%20beta%20fechado%20do%20Gradea.%0A-%20Sistema%20(Android%20ou%20iOS)%3A%20%0A-%20Curso%20%2F%20per%C3%ADodo%20(opcional)%3A%20%0A">
+            Enviar e-mail de interesse
+          </a>
+          <a class="beta-mail" href="mailto:arakaki.yan.jp@gmail.com">arakaki.yan.jp@gmail.com</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
