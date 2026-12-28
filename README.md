@@ -2,6 +2,14 @@
 
 Organizador acadêmico pessoal para **Android** e **iOS**, feito para funcionar prioritariamente **offline**, sem anúncios e sem rastreamento.
 
+> **Status:** Beta fechado · **Origem:** UniFluxo (TCC) → Gradea (comercial)
+
+## Quero participar do beta
+
+Estamos recrutando beta testers para **Android** e **iOS**. Envie um e-mail informando seu sistema operacional:
+
+- E-mail: [arakaki.yan.jp@gmail.com](mailto:arakaki.yan.jp@gmail.com?subject=Interesse%20no%20beta%20fechado%20%E2%80%94%20Gradea)
+
 ## Recursos
 
 - **Grade horária inteligente** com próxima aula e compartilhamento por QR Code/código (sem notas ou faltas)

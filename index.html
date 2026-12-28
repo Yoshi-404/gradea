@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Gradea — Organização acadêmica e produtividade</title>
-  <meta name="description" content="Gradea: organize sua grade horária, notas, faltas, tarefas, sessões de foco e carteirinha em um só lugar — offline por padrão, para Android e iOS.">
+  <title>Gradea — Beta fechado · Organização acadêmica</title>
+  <meta name="description" content="Gradea (beta fechado): organize sua grade horária, notas, faltas, tarefas, sessões de foco e carteirinha em um só lugar — offline por padrão, para Android e iOS.">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -14,6 +14,8 @@
       <a class="brand" href="./index.html">Gradea</a>
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="./index.html" aria-current="page">Início</a>
+        <a href="#capturas">Capturas</a>
+        <a href="#beta">Beta fechado</a>
         <a href="./privacy.html">Privacidade</a>
         <a href="./terms.html">Termos</a>
       </nav>
@@ -22,18 +24,54 @@
 
   <main class="container">
     <section class="hero">
-      <span class="badge">Android &amp; iOS · Offline-first</span>
+      <span class="badge badge-beta">
+        <span class="status-dot" aria-hidden="true"></span>
+        Beta fechado · Android &amp; iOS · Offline-first
+      </span>
       <h1>Sua rotina acadêmica em um só lugar.</h1>
       <p class="subtitle">
         Organize grade horária, notas, faltas, provas, sessões de foco, portais e controle manual da carteira — sem anúncios, sem rastreamento e com privacidade em primeiro lugar.
       </p>
       <div class="cta-group">
-        <a class="btn btn-primary" href="#recursos">Conhecer recursos</a>
-        <a class="btn" href="./privacy.html">Política de Privacidade</a>
+        <a class="btn btn-primary" href="mailto:arakaki.yan.jp@gmail.com?subject=Interesse%20no%20beta%20fechado%20%E2%80%94%20Gradea&amp;body=Ol%C3%A1%2C%20Yan!%0A%0AQuero%20participar%20do%20beta%20fechado%20do%20Gradea.%0A-%20Sistema%20(Android%20ou%20iOS)%3A%20%0A-%20Curso%20%2F%20per%C3%ADodo%20(opcional)%3A%20%0A">Quero participar do beta</a>
+        <a class="btn" href="#capturas">Ver capturas reais</a>
       </div>
     </section>
 
-    <section id="recursos" aria-labelledby="recursos-titulo">
+    <section class="story-section" aria-labelledby="origem-titulo">
+      <div class="card story-card">
+        <p class="eyebrow">Origem</p>
+        <h2 id="origem-titulo">UniFluxo TCC &rarr; Gradea comercial</h2>
+        <p>
+          O projeto nasceu como o <strong>UniFluxo</strong>, um Trabalho de Conclusão de Curso focado em simplificar a rotina universitária. Com o uso real e evolução contínua, foi reescrito com foco em privacidade, modo offline-first, widgets nativos e estabilidade — tornando-se o <strong>Gradea</strong>, agora em fase de beta fechado antes do lançamento comercial na Google Play e na App Store.
+        </p>
+      </div>
+    </section>
+
+    <section id="capturas" class="section-spaced" aria-labelledby="capturas-titulo">
+      <h2 id="capturas-titulo">Capturas reais do app</h2>
+      <p class="section-lead">Telas reais da versão atual em desenvolvimento para Android e iOS.</p>
+      <div class="screenshots-grid">
+        <figure class="screenshot-item">
+          <img src="./assets/home.jpg" alt="Tela inicial do Gradea exibindo próxima aula, média geral, tarefas pendentes, tempo de foco e saldo da carteira." width="919" height="2000" loading="lazy">
+          <figcaption>Início e resumo do dia</figcaption>
+        </figure>
+        <figure class="screenshot-item">
+          <img src="./assets/student-id.jpg" alt="Carteirinha estudantil digital no Gradea com código de barras e botão para exibir QR Code." width="919" height="2000" loading="lazy">
+          <figcaption>Carteirinha digital</figcaption>
+        </figure>
+        <figure class="screenshot-item">
+          <img src="./assets/calendar.jpg" alt="Calendário mensal do Gradea com legenda de provas, tarefas e aulas por data." width="919" height="2000" loading="lazy">
+          <figcaption>Calendário de provas e tarefas</figcaption>
+        </figure>
+        <figure class="screenshot-item">
+          <img src="./assets/settings.jpg" alt="Configurações do Gradea com lembretes antes da aula, modo recesso, máscara nos widgets e backup local em JSON." width="919" height="2000" loading="lazy">
+          <figcaption>Privacidade, lembretes e backup</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="recursos" class="section-spaced" aria-labelledby="recursos-titulo">
       <h2 id="recursos-titulo">Principais recursos</h2>
       <div class="grid">
         <div class="card">
@@ -63,13 +101,20 @@
       </div>
     </section>
 
-    <section style="margin-top: 40px;" aria-labelledby="contato-titulo">
-      <div class="card">
-        <h2 id="contato-titulo">Suporte e transparência</h2>
+    <section id="beta" class="section-spaced" aria-labelledby="beta-titulo">
+      <div class="card beta-card">
+        <span class="badge badge-beta">
+          <span class="status-dot" aria-hidden="true"></span>
+          Vagas limitadas
+        </span>
+        <h2 id="beta-titulo">Participe do beta fechado</h2>
         <p>
-          Dúvidas, feedback ou solicitações sobre privacidade:
-          <a href="mailto:arakaki.yan.jp@gmail.com">arakaki.yan.jp@gmail.com</a>.
+          Estamos recrutando estudantes para testar o Gradea no dia a dia em <strong>Android</strong> e <strong>iOS</strong>. Envie um e-mail informando seu sistema operacional para entrar na lista de acesso antecipado.
         </p>
+        <div class="cta-group beta-actions">
+          <a class="btn btn-primary" href="mailto:arakaki.yan.jp@gmail.com?subject=Interesse%20no%20beta%20fechado%20%E2%80%94%20Gradea&amp;body=Ol%C3%A1%2C%20Yan!%0A%0AQuero%20participar%20do%20beta%20fechado%20do%20Gradea.%0A-%20Sistema%20(Android%20ou%20iOS)%3A%20%0A-%20Curso%20%2F%20per%C3%ADodo%20(opcional)%3A%20%0A">Enviar e-mail de interesse</a>
+          <span class="beta-email">ou escreva para <a href="mailto:arakaki.yan.jp@gmail.com">arakaki.yan.jp@gmail.com</a></span>
+        </div>
       </div>
     </section>
   </main>
