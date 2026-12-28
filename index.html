@@ -112,8 +112,8 @@
   }
 
   /* faixa de matérias */
-  .ticker-wrap{overflow:hidden;padding:8px 0}
-  .ticker{background:var(--red);color:#fff;transform:rotate(-1.2deg);margin:0 -12px;padding:11px 0;overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+  .ticker-wrap{overflow:hidden;padding:clamp(26px,3.2vw,44px) 0}
+  .ticker{background:var(--red);color:#fff;transform:rotate(-1.2deg);margin:0 -24px;padding:11px 0;overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
   .ticker-in{display:flex;gap:34px;width:max-content;font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:17px;white-space:nowrap;animation:slide 30s linear infinite}
   @keyframes slide{to{transform:translateX(-50%)}}
   @media(prefers-reduced-motion:reduce){.ticker-in{animation:none} html{scroll-behavior:auto}}
@@ -275,7 +275,7 @@
   <section class="hero">
     <span class="shape tri" style="top:52px;left:4%"></span>
     <span class="shape ring" style="top:70px;right:6%;border-color:var(--c-blue)"></span>
-    <span class="shape dot" style="bottom:120px;left:7%;background:var(--c-pink)"></span>
+    <span class="shape dot" style="bottom:48px;left:3%;background:var(--c-pink)"></span>
     <span class="shape sq" style="bottom:56px;right:3%"></span>
     <span class="shape dot" style="top:46%;left:46%;background:var(--red)"></span>
     <div class="wrap hero-in">
